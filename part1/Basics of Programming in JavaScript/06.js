@@ -14,3 +14,13 @@ console.log(firstName.length);  // spaces are count in length
 console.log(firstName[firstName.length-2]); // index from last
 
 // last Index : length - 1 
+
+// --------------------Ways to create string--------------------------
+
+//Way - 1 (as primitive, using string literals)
+const string1 = "A string primitive";
+const string2 = 'Also a string primitive';
+const string3 = `Yet another string primitive`;
+
+//Way - 2 (as Objects, using String() constructor)
+const string4 = new String("A String object");
